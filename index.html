@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Método A Chave — Aprenda a compreender a Palavra de Deus</title>
+  <meta name="description" content="Uma jornada prática de conhecimento bíblico, mesmo para quem nunca estudou teologia. Aprenda a compreender a Palavra de Deus com os cinco pilares do Método C.H.A.V.E. e o aplicativo A Chave.">
+  <meta name="theme-color" content="#172C27">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Método A Chave — Aprenda a compreender a Palavra de Deus">
+  <meta property="og:description" content="Uma jornada prática de conhecimento bíblico, mesmo para quem nunca estudou teologia.">
+  <!-- INSERIR: imagem de compartilhamento (1200 × 630 px) -->
+  <!-- <meta property="og:image" content="https://SEU-DOMINIO/assets/img/og-image.jpg"> -->
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Fontes locais (sem dependência externa): título editorial + texto acessível -->
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Ícones (sprite SVG) -->
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-key" viewBox="0 0 64 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="16" r="10.5"/><path d="M14 10.2v11.6M10 14h8M24.5 16H59M50 16v6.5M55.5 16v4.5M30 12.5v7"/></g></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.25"/><path d="m8.4 12.3 2.4 2.4 4.8-5"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.4-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" fill="currentColor"/></symbol>
+    <symbol id="i-cc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 15h4M14 15h3M7 11h2M12 11h5"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/><circle cx="12" cy="12" r="10"/></g></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></g></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></g></symbol>
+    <symbol id="i-messages" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></g></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4M22 5h-4M4 17v2M5 18H3"/></g></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></g></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.5c.5 5.6 2.6 8.3 10.5 10.5C14.6 14.2 12.5 16.9 12 22.5c-.5-5.6-2.6-8.3-10.5-10.5C9.4 9.8 11.5 7.1 12 1.5z" fill="currentColor"/></symbol>
+    <symbol id="i-x-circle" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.25"/><path d="m14.8 9.2-5.6 5.6M9.2 9.2l5.6 5.6"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></g></symbol>
+    <symbol id="i-key-sm" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></g></symbol>
+  </svg>
+
+  <main>
+
+    <!-- =====================================================================
+         BLOCO 01 — PRIMEIRA DOBRA: headline visível antes da VSL, um único vídeo principal
+         ===================================================================== -->
+    <section class="hero section section--dark grain" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="brand hero__brand">
+          <svg class="brand__mark" aria-hidden="true"><use href="#i-key"/></svg>
+          <span class="brand__text"><span class="brand__script">Método</span><span class="brand__word">A Chave</span></span>
+        </p>
+
+        <h1 class="display hero__title" id="hero-title">Existe um conhecimento que pode acompanhar <em>toda a sua vida <span class="swash">com Deus.</span></em></h1>
+
+        <p class="hero__lead">Aprenda a compreender a Palavra de Deus, desenvolva discernimento bíblico e leve os ensinamentos das Escrituras para a sua vida.</p>
+        <p class="hero__note">Uma jornada prática de conhecimento bíblico, mesmo para quem nunca estudou teologia.</p>
+
+        <!-- VSL: o vídeo só carrega quando o visitante clica (configure o link em assets/js/main.js) -->
+        <div class="vsl" data-vsl>
+          <div class="vsl__frame">
+            <button class="vsl__poster" type="button" aria-label="Assistir ao vídeo: Conheça o Método A Chave">
+              <!-- OPCIONAL: capa do vídeo (1280 × 720 px)
+              <img src="assets/img/vsl-capa.webp" alt="" width="1280" height="720"> -->
+              <span class="vsl__corner vsl__corner--tl" aria-hidden="true"></span>
+              <span class="vsl__corner vsl__corner--tr" aria-hidden="true"></span>
+              <span class="vsl__corner vsl__corner--bl" aria-hidden="true"></span>
+              <span class="vsl__corner vsl__corner--br" aria-hidden="true"></span>
+              <span class="vsl__play" aria-hidden="true"><svg class="i"><use href="#i-play"/></svg></span>
+              <span class="vsl__label">Conheça o Método A Chave</span>
+              <span class="vsl__cc"><svg class="i" aria-hidden="true"><use href="#i-cc"/></svg>Vídeo com legendas</span>
+            </button>
+          </div>
+          <p class="vsl__cc-mobile"><svg class="i" aria-hidden="true"><use href="#i-cc"/></svg>Vídeo com legendas</p>
+        </div>
+
+        <div class="cta">
+          <a class="btn" href="#oferta" data-checkout><span>Quero começar minha jornada</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="cta__price">Investimento: <strong>R$ 47</strong></p>
+          <ul class="trust">
+            <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Método prático</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg>Aplicativo integrado</li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>Garantia de 7 dias</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa de destaques -->
+    <div class="marquee" aria-label="Destaques: método prático, aplicativo de estudo integrado, garantia de 7 dias, mesmo para quem nunca estudou teologia">
+      <div class="marquee__track" aria-hidden="true">
+        <div class="marquee__group">
+          <span>Método prático</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Aplicativo de estudo integrado</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Garantia de 7 dias</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Mesmo para quem nunca estudou teologia</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Método prático</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Aplicativo de estudo integrado</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Garantia de 7 dias</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Mesmo para quem nunca estudou teologia</span><svg class="i"><use href="#i-star"/></svg>
+        </div>
+        <div class="marquee__group">
+          <span>Método prático</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Aplicativo de estudo integrado</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Garantia de 7 dias</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Mesmo para quem nunca estudou teologia</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Método prático</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Aplicativo de estudo integrado</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Garantia de 7 dias</span><svg class="i"><use href="#i-star"/></svg>
+          <span>Mesmo para quem nunca estudou teologia</span><svg class="i"><use href="#i-star"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         BLOCO 02 — IDENTIFICAÇÃO EMOCIONAL
+         ===================================================================== -->
+    <section class="section section--ivory" aria-labelledby="identify-title">
+      <div class="container">
+        <div class="split">
+          <div class="split__aside" data-reveal>
+            <h2 class="title" id="identify-title">Você já desejou conhecer <em>muito mais da Palavra de Deus?</em></h2>
+          </div>
+          <div data-reveal>
+            <div class="story">
+              <p>Já ouviu alguém explicar uma passagem bíblica e ficou impressionado ao perceber quantas coisas existiam naquele texto que você nunca havia notado?</p>
+              <p>Talvez, em algum momento, tenha sentido vontade de abrir sua Bíblia e conseguir fazer essas mesmas descobertas.</p>
+            </div>
+            <ul class="checklist">
+              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Compreender melhor os ensinamentos de Jesus.</span></li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Entender o significado das histórias que ouviu durante toda a vida.</span></li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Encontrar nas Escrituras princípios para orientar suas decisões.</span></li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg><span>Saber avaliar aquilo que ouve e compartilhar a Palavra com as pessoas que ama.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="paper-wrap motive" data-reveal>
+          <div class="paper">
+            <ul class="not-list">
+              <li><svg class="i" aria-hidden="true"><use href="#i-x-circle"/></svg><span>Não para se tornar um teólogo.</span></li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-x-circle"/></svg><span>Não para ocupar um púlpito.</span></li>
+            </ul>
+            <p class="paper__big">Mas porque existe um desejo de conhecer mais a Deus e compreender aquilo que Ele nos revelou através das Escrituras.</p>
+          </div>
+        </div>
+
+        <p class="turn" data-reveal><strong><span>E se você aprendesse a fazer isso pessoalmente?</span></strong></p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         BLOCO 03 — AMPLIAÇÃO DO DESEJO
+         ===================================================================== -->
+    <section class="section section--dark grain" aria-labelledby="desire-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="title" id="desire-title">Imagine o que aprender a compreender a Palavra pode <em>acrescentar à sua vida.</em></h2>
+        </div>
+
+        <div class="benefits">
+          <article class="benefit" data-reveal>
+            <div class="benefit__top"><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></span><span class="benefit__num" aria-hidden="true">01</span></div>
+            <h3>Conhecer mais a Deus</h3>
+            <p>Compreender melhor Seu caráter, Seus ensinamentos e aquilo que Ele revelou nas Escrituras.</p>
+          </article>
+          <article class="benefit" data-reveal>
+            <div class="benefit__top"><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-compass"/></svg></span><span class="benefit__num" aria-hidden="true">02</span></div>
+            <h3>Encontrar sabedoria para a vida</h3>
+            <p>Aprender a identificar princípios bíblicos que possam orientar suas escolhas, seus relacionamentos e suas atitudes.</p>
+          </article>
+          <article class="benefit" data-reveal>
+            <div class="benefit__top"><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="benefit__num" aria-hidden="true">03</span></div>
+            <h3>Saber em que acredita e por que acredita</h3>
+            <p>Desenvolver critérios para avaliar ensinamentos e compreender melhor os fundamentos da sua fé.</p>
+          </article>
+          <article class="benefit" data-reveal>
+            <div class="benefit__top"><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-sparkles"/></svg></span><span class="benefit__num" aria-hidden="true">04</span></div>
+            <h3>Desfrutar dos seus momentos com a Palavra</h3>
+            <p>Experimentar a satisfação de compreender uma passagem, descobrir conexões e perceber detalhes que antes passavam despercebidos.</p>
+          </article>
+          <article class="benefit" data-reveal>
+            <div class="benefit__top"><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-sprout"/></svg></span><span class="benefit__num" aria-hidden="true">05</span></div>
+            <h3>Perceber que está avançando</h3>
+            <p>Desenvolver progressivamente seu conhecimento das Escrituras, sem precisar ingressar em uma formação acadêmica.</p>
+          </article>
+          <article class="benefit" data-reveal>
+            <div class="benefit__top"><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span><span class="benefit__num" aria-hidden="true">06</span></div>
+            <h3>Compartilhar a Palavra com quem você ama</h3>
+            <p>Conseguir explicar ensinamentos bíblicos com mais clareza aos filhos, familiares e amigos.</p>
+          </article>
+          <article class="benefit" data-reveal>
+            <div class="benefit__top"><span class="icon-box"><svg class="i" aria-hidden="true"><use href="#i-key-sm"/></svg></span><span class="benefit__num" aria-hidden="true">07</span></div>
+            <h3>Possuir um conhecimento para toda a vida</h3>
+            <p>Aprender um processo de estudo que poderá utilizar pessoalmente sempre que abrir as Escrituras.</p>
+          </article>
+          <a class="benefit benefit--cta" href="#oferta" data-checkout data-reveal>
+            <span class="benefit--cta__title">Comece sua jornada com o <em>Método A Chave.</em></span>
+            <span class="benefit--cta__foot">
+              <span class="benefit--cta__price">Investimento: <strong>R$ 47</strong></span>
+              <span class="benefit--cta__go">Quero começar<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         BLOCO 04 — MECANISMO C.H.A.V.E.
+         ===================================================================== -->
+    <section class="section section--sand" aria-labelledby="caminho-title">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">O caminho</p>
+          <h2 class="title" id="caminho-title">Existe um caminho para <em>compreender a Palavra de Deus.</em></h2>
+          <p class="lead">Imagine saber exatamente o que fazer sempre que abrir sua Bíblia.</p>
+        </div>
+
+        <ol class="path" data-reveal>
+          <li><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span>O que observar.</span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span>Quais perguntas fazer.</span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span>Como compreender o significado de uma passagem.</span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg><span>Como identificar os ensinamentos que podem ser levados para a sua vida.</span></li>
+        </ol>
+
+        <div class="intro-method" data-reveal>
+          <p class="origin origin--light">
+            <svg class="brand__mark" aria-hidden="true"><use href="#i-key"/></svg>
+            <span>Foi para ensinar esse caminho que nasceu o <em>Método A Chave.</em></span>
+          </p>
+          <p class="lead">Cinco pilares que ajudarão você a compreender as Escrituras com mais clareza, profundidade e discernimento, mesmo que nunca tenha estudado teologia.</p>
+        </div>
+
+        <h3 class="pillars__title" data-reveal>Os cinco pilares do Método C.H.A.V.E.</h3>
+        <ol class="pillars">
+          <li class="pillar" data-reveal>
+            <p class="pillar__step" aria-hidden="true"><span>Pilar</span><i></i><span>01</span></p>
+            <span class="pillar__letter" aria-hidden="true">C</span>
+            <div class="pillar__body">
+              <h4 class="pillar__name">Contextualizar</h4>
+              <p class="pillar__text">Compreenda a passagem dentro do seu contexto.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal>
+            <p class="pillar__step" aria-hidden="true"><span>Pilar</span><i></i><span>02</span></p>
+            <span class="pillar__letter" aria-hidden="true">H</span>
+            <div class="pillar__body">
+              <h4 class="pillar__name">História</h4>
+              <p class="pillar__text">Conheça as circunstâncias que ajudam a esclarecer o texto.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal>
+            <p class="pillar__step" aria-hidden="true"><span>Pilar</span><i></i><span>03</span></p>
+            <span class="pillar__letter" aria-hidden="true">A</span>
+            <div class="pillar__body">
+              <h4 class="pillar__name">Analisar</h4>
+              <p class="pillar__text">Identifique detalhes importantes para a compreensão da mensagem.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal>
+            <p class="pillar__step" aria-hidden="true"><span>Pilar</span><i></i><span>04</span></p>
+            <span class="pillar__letter" aria-hidden="true">V</span>
+            <div class="pillar__body">
+              <h4 class="pillar__name">Verificar</h4>
+              <p class="pillar__text">Desenvolva critérios para avaliar interpretações.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal>
+            <p class="pillar__step" aria-hidden="true"><span>Pilar</span><i></i><span>05</span></p>
+            <span class="pillar__letter" aria-hidden="true">E</span>
+            <div class="pillar__body">
+              <h4 class="pillar__name">Extrair</h4>
+              <p class="pillar__text">Reflita sobre os ensinamentos e suas aplicações à vida.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         BLOCO 04 — QUEBRA DA PRINCIPAL CRENÇA LIMITANTE
+         ===================================================================== -->
+    <section class="section section--dark grain" aria-labelledby="belief-title">
+      <div class="container">
+        <div class="split">
+          <div class="split__aside" data-reveal>
+            <h2 class="title" id="belief-title">Compreender a Bíblia não precisa ser um privilégio de <em>quem estudou teologia.</em></h2>
+          </div>
+          <ul class="not-list not-list--dark" data-reveal>
+            <li><svg class="i" aria-hidden="true"><use href="#i-x-circle"/></svg><span>Você não precisa começar aprendendo hebraico ou grego.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-x-circle"/></svg><span>Não precisa possuir uma biblioteca de comentários bíblicos.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-x-circle"/></svg><span>Não precisa dedicar anos a uma formação acadêmica para começar a compreender melhor as Escrituras.</span></li>
+          </ul>
+        </div>
+
+        <div class="way" data-reveal>
+          <p class="way__big">Existe um caminho que pode tornar seus estudos mais organizados, acessíveis e significativos.</p>
+          <p class="way__text">Um caminho que ensina o que observar, quais perguntas fazer, como compreender o contexto e como identificar os ensinamentos presentes no texto.</p>
+        </div>
+
+        <p class="origin" data-reveal>
+          <svg class="brand__mark" aria-hidden="true"><use href="#i-key"/></svg>
+          <strong>Foi para tornar esse conhecimento acessível que nasceu o <em>Método A Chave.</em></strong>
+        </p>
+
+        <div class="cta" data-reveal>
+          <a class="btn" href="#oferta" data-checkout><span>Quero começar minha jornada</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="cta__price">Investimento: <strong>R$ 47</strong> · Garantia de 7 dias</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         APLICATIVO
+         ===================================================================== -->
+    <section class="section section--ivory" aria-labelledby="app-title">
+      <div class="container app">
+        <div data-reveal>
+          <p class="eyebrow">Aplicativo A Chave</p>
+          <h2 class="title" id="app-title">A experiência continua <em>depois das aulas.</em></h2>
+          <p class="lead">Com o aplicativo A Chave, você poderá utilizar uma ferramenta de estudo que organiza informações sobre as passagens bíblicas e auxilia na aplicação do método.</p>
+
+          <ol class="flow">
+            <li>Aprenda.</li>
+            <li>Pratique.</li>
+            <li>Compreenda.</li>
+            <li>Continue estudando.</li>
+          </ol>
+
+          <div class="paper-wrap note">
+            <div class="paper">
+              <p class="note__strong">O objetivo não é substituir as Escrituras ou entregar todas as respostas prontas.</p>
+              <p>É tornar o conhecimento adquirido útil durante seus próprios momentos de estudo.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="app__visual" data-reveal>
+          <div class="phone">
+            <span class="phone__island" aria-hidden="true"></span>
+            <div class="phone__screen">
+              <!-- INSERIR: captura autêntica da interface do aplicativo (ex.: 1080 × 2234 px), substituindo o bloco .shot-ph abaixo:
+              <img src="assets/img/app-tela.webp" alt="Tela do aplicativo A Chave durante um estudo bíblico" width="1080" height="2234" loading="lazy" decoding="async"> -->
+              <div class="shot-ph">
+                <svg class="brand__mark" aria-hidden="true"><use href="#i-key"/></svg>
+                <span class="shot-ph__brand">A Chave</span>
+                <span class="ph__tag">Inserir</span>
+                <span class="shot-ph__text">Captura real da interface do aplicativo</span>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PROFESSOR E DEPOIMENTOS (somente informações e experiências reais)
+         ===================================================================== -->
+    <section class="section section--sand" aria-labelledby="prof-title">
+      <div class="container">
+        <div class="teacher">
+          <div class="portrait-wrap" data-reveal>
+            <div class="portrait ph">
+              <!-- INSERIR: fotografia profissional e natural do professor (ex.: 800 × 1000 px), substituindo o bloco .portrait__ph:
+              <img src="assets/img/professor.webp" alt="Foto de [nome do professor]" width="800" height="1000" loading="lazy" decoding="async"> -->
+              <div class="portrait__ph">
+                <svg class="i" aria-hidden="true"><use href="#i-user"/></svg>
+                <span class="ph__tag">Inserir</span>
+                <span>Fotografia profissional e natural do professor</span>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal>
+            <p class="eyebrow">Quem conduz</p>
+            <h2 class="title" id="prof-title">Conheça quem vai conduzir <em>essa jornada.</em></h2>
+
+            <!-- INSERIR: apresentação do professor (substitua este bloco pelo texto final) -->
+            <div class="ph teacher__bio">
+              <span class="ph__tag">Inserir</span>
+              <p class="teacher__name">Nome do professor</p>
+              <p>Apresentação do professor: experiência, formação e informações verificáveis.</p>
+            </div>
+            <ul class="facts">
+              <li class="ph"><strong>—</strong>Formação</li>
+              <li class="ph"><strong>—</strong>Experiência</li>
+              <li class="ph"><strong>—</strong>Dado verificável</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- INSERIR: depoimentos autênticos de alunos, caso disponíveis. Se não houver, remova este bloco inteiro. -->
+        <div class="testimonials" data-reveal>
+          <div class="testimonials__head">
+            <h3 class="subtitle">Experiências de <em>alunos</em></h3>
+            <p>Espaço reservado para depoimentos reais, publicados com autorização.</p>
+          </div>
+          <div class="testimonials__grid">
+            <figure class="t-card ph">
+              <svg class="i" aria-hidden="true"><use href="#i-quote"/></svg>
+              <span class="ph__tag">Inserir</span>
+              <p>Depoimento autêntico de aluno (texto ou print).</p>
+              <div class="t-card__lines" aria-hidden="true"><i></i><i></i><i></i></div>
+            </figure>
+            <figure class="t-card ph">
+              <svg class="i" aria-hidden="true"><use href="#i-quote"/></svg>
+              <span class="ph__tag">Inserir</span>
+              <p>Depoimento autêntico de aluno (texto ou print).</p>
+              <div class="t-card__lines" aria-hidden="true"><i></i><i></i><i></i></div>
+            </figure>
+            <figure class="t-card ph">
+              <svg class="i" aria-hidden="true"><use href="#i-quote"/></svg>
+              <span class="ph__tag">Inserir</span>
+              <p>Depoimento autêntico de aluno (texto ou print).</p>
+              <div class="t-card__lines" aria-hidden="true"><i></i><i></i><i></i></div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         OFERTA — preço claro antes do checkout
+         ===================================================================== -->
+    <section class="section section--dark grain offer" id="oferta" aria-labelledby="oferta-title">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Sua inscrição</p>
+          <h2 class="title" id="oferta-title">Comece sua jornada com o <em>Método A Chave.</em></h2>
+          <p class="lead">Você terá acesso ao treinamento de compreensão bíblica e à ferramenta prática que auxilia na utilização do método.</p>
+        </div>
+
+        <div class="ticket" data-reveal>
+          <div class="ticket__part ticket__part--top">
+            <p class="brand brand--light">
+              <svg class="brand__mark" aria-hidden="true"><use href="#i-key"/></svg>
+              <span class="brand__text"><span class="brand__script">Método</span><span class="brand__word">A Chave</span></span>
+            </p>
+            <p class="ticket__kicker">Tudo o que você precisa para começar</p>
+
+            <ul class="ticket__list">
+              <li>
+                <svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg>
+                <div><strong>Treinamento Método A Chave</strong><span class="ticket__desc">Compreensão bíblica a partir dos cinco pilares C.H.A.V.E.</span></div>
+              </li>
+              <li>
+                <svg class="i" aria-hidden="true"><use href="#i-check-circle"/></svg>
+                <div><strong>Aplicativo A Chave</strong><span class="ticket__desc">Ferramenta prática que auxilia na utilização do método.</span></div>
+              </li>
+              <!-- INSERIR: entregáveis adicionais confirmados (um <li> por item) -->
+              <li>
+                <svg class="i" aria-hidden="true"><use href="#i-plus"/></svg>
+                <div class="ph"><span class="ph__tag">Inserir</span><span class="ticket__desc">Entregáveis adicionais confirmados</span></div>
+              </li>
+              <!-- INFORMAR: período de acesso -->
+              <li>
+                <svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>
+                <div class="ph"><span class="ph__tag">Informar</span><span class="ticket__desc">Período de acesso ao treinamento e ao aplicativo</span></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="ticket__part ticket__part--bottom">
+            <p class="ticket__label">Investimento</p>
+            <p class="ticket__price" aria-label="R$ 47"><span class="ticket__cur" aria-hidden="true">R$</span><span class="ticket__val" aria-hidden="true">47</span></p>
+            <!-- OPCIONAL: condição de pagamento, exatamente como aparece no checkout
+            <p class="ticket__terms">ou em até 0x de R$ 0,00 no cartão</p> -->
+
+            <a class="btn btn--green" href="#oferta" data-checkout><span>Quero começar minha jornada</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+
+            <ul class="ticket__secure">
+              <li><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg>Compra segura</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>7 dias para conhecer o método</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         GARANTIA
+         ===================================================================== -->
+    <section class="section section--ivory" aria-labelledby="garantia-title">
+      <div class="container guarantee">
+        <div class="seal" data-reveal>
+          <svg viewBox="0 0 240 240" role="img" aria-label="Garantia de 7 dias">
+            <defs>
+              <path id="seal-path" d="M120 120m-93 0a93 93 0 1 1 186 0a93 93 0 1 1 -186 0"/>
+            </defs>
+            <circle cx="120" cy="120" r="118" fill="#172C27"/>
+            <circle cx="120" cy="120" r="110" fill="none" stroke="#DFCBA0" stroke-opacity=".45"/>
+            <circle cx="120" cy="120" r="76" fill="none" stroke="#DFCBA0" stroke-opacity=".45"/>
+            <text font-family="Instrument Sans, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.6" fill="#DFCBA0">
+              <textPath href="#seal-path" textLength="578" lengthAdjust="spacing">7 DIAS PARA CONHECER O MÉTODO • GARANTIA • MÉTODO A CHAVE •</textPath>
+            </text>
+            <text x="120" y="146" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-size="100" fill="#DFCBA0">7</text>
+            <text x="120" y="176" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="22" fill="#F5F1E8">dias</text>
+          </svg>
+        </div>
+        <div data-reveal>
+          <p class="eyebrow">Garantia</p>
+          <h2 class="title" id="garantia-title">Conheça a proposta <em>com segurança.</em></h2>
+          <p class="lead">Você terá sete dias para conhecer o Método A Chave e avaliar se a experiência corresponde àquilo que procura, conforme as condições de reembolso apresentadas na compra.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PERGUNTAS FREQUENTES
+         ===================================================================== -->
+    <section class="section section--sand" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Dúvidas</p>
+          <h2 class="title" id="faq-title">Perguntas <em>frequentes</em></h2>
+        </div>
+
+        <div class="faq" data-reveal>
+          <details class="faq__item" name="faq" open>
+            <summary>Preciso estudar teologia para participar?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Não. O método é apresentado de maneira acessível para quem deseja desenvolver sua compreensão das Escrituras.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>É um treinamento para pregadores?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Não exclusivamente. A proposta é auxiliar no estudo bíblico pessoal.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Como funciona o aplicativo?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Ele integra a experiência do Método A Chave e auxilia na compreensão e no estudo das passagens.</p></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Quanto tempo terei de acesso?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <!-- INFORMAR: condições reais de acesso -->
+            <div class="faq__body"><div class="ph"><span class="ph__tag">Informar</span><span>As condições reais de acesso ao treinamento e ao aplicativo.</span></div></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Existe alguma cobrança adicional?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <!-- INFORMAR: o que está incluído e se existem opções adicionais -->
+            <div class="faq__body"><div class="ph"><span class="ph__tag">Informar</span><span>Quais recursos estão incluídos e se existem opções adicionais.</span></div></div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Como funciona a garantia?<span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Você poderá solicitar o reembolso dentro do prazo informado na compra.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         FECHAMENTO
+         ===================================================================== -->
+    <section class="section section--dark grain closing" aria-labelledby="closing-title">
+      <div class="container container--narrow">
+        <svg class="closing__key" viewBox="0 0 320 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="key-gold" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="110">
+              <stop offset="0" stop-color="#F1E5C8"/>
+              <stop offset=".55" stop-color="#DFCBA0"/>
+              <stop offset="1" stop-color="#B99B66"/>
+            </linearGradient>
+          </defs>
+          <g fill="none" stroke="url(#key-gold)" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="64" cy="60" r="42" stroke-width="5"/>
+            <circle cx="64" cy="60" r="32" stroke-width="1.25" stroke-opacity=".7"/>
+            <path d="M64 36v48M51 52h26" stroke-width="5"/>
+            <circle cx="64" cy="12.5" r="3.5" stroke-width="2"/>
+            <circle cx="64" cy="107.5" r="3.5" stroke-width="2"/>
+            <circle cx="16.5" cy="60" r="3.5" stroke-width="2"/>
+            <path d="M106 60h10" stroke-width="7"/>
+            <rect x="116" y="49" width="9" height="22" rx="3" stroke-width="3"/>
+            <rect x="129" y="52.5" width="6" height="15" rx="2.5" stroke-width="2.5"/>
+            <path d="M135 60h150" stroke-width="6"/>
+            <path d="M244 60v28h12V76h10v18h12V80h9V60" stroke-width="5"/>
+            <circle cx="292" cy="60" r="4.5" stroke-width="3"/>
+          </g>
+        </svg>
+
+        <div class="closing__lines" data-reveal>
+          <p>Existem conhecimentos que utilizamos durante uma fase da vida.</p>
+          <p>E existem conhecimentos que podem nos acompanhar durante toda uma caminhada.</p>
+        </div>
+        <h2 class="title closing__title" id="closing-title" data-reveal>Aprender a compreender a Palavra de Deus <em>é um deles.</em></h2>
+
+        <div class="cta" data-reveal>
+          <a class="btn" href="#oferta" data-checkout><span>Quero começar com o Método A Chave</span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="cta__price">Investimento: <strong>R$ 47</strong> · Garantia de 7 dias</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="brand">
+        <svg class="brand__mark" aria-hidden="true"><use href="#i-key"/></svg>
+        <span class="brand__text"><span class="brand__script">Método</span><span class="brand__word">A Chave</span></span>
+      </p>
+      <!-- INSERIR: dados do responsável pela oferta -->
+      <p class="footer__legal"><span class="ph__tag">Inserir</span>Razão social · CNPJ · E-mail de contato</p>
+      <nav class="footer__links" aria-label="Informações legais">
+        <a href="#">Política de privacidade</a>
+        <a href="#">Termos de uso</a>
+      </nav>
+      <p>© <span data-year>2026</span> Método A Chave. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
