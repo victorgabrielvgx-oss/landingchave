@@ -1,37 +1,43 @@
 # Método A Chave — Landing page (low ticket · R$ 47)
 
-Página de vendas estática (HTML + CSS + JS puro), mobile-first. Não precisa de build: basta publicar a pasta em qualquer hospedagem estática (Vercel, Netlify, GitHub Pages, Hostinger etc.).
+Página de vendas estática (HTML + CSS + JS puro), mobile-first, inspirada nas referências *Método Juridicamente Blindado* e *Página de captura Armando D'ávila*: seções escuras com brilho dourado, faixas de destaque, cards conectados por linhas e nós, capas de módulos, mockups do aplicativo e dos materiais.
+
+Não precisa de build: publique a pasta em qualquer hospedagem estática (Vercel, Netlify, GitHub Pages, Hostinger etc.). Todas as ilustrações são CSS/SVG, então a página não depende de imagens externas e carrega rápido no celular.
 
 ```
-index.html              → página completa (copy, seções e marcações)
+index.html              → página completa
 assets/css/styles.css   → estilos (paleta, tipografia, componentes)
-assets/js/main.js       → configuração do checkout e da VSL + animações mínimas
-assets/fonts/           → fontes locais (Instrument Serif, Instrument Sans, Pinyon Script) + licença OFL
-assets/img/favicon.svg  → ícone da aba (chave)
+assets/js/main.js       → checkout, VSL, CTA fixo no celular e animações mínimas
+assets/fonts/           → Plus Jakarta Sans + Instrument Serif (locais) + licença OFL
+assets/img/favicon.svg  → ícone da aba
 ```
 
 ## Direção visual
 
 | Elemento | Definição |
 |---|---|
-| Verde profundo | `#172C27` (seções escuras, botões sobre fundo claro) |
-| Dourado suave | `#DFCBA0` (destaques, botões sobre fundo escuro) |
+| Verde profundo | `#172C27` (fundo principal) |
+| Dourado suave | `#DFCBA0` (destaques, botões e brilhos) |
 | Marfim | `#F5F1E8` (seções claras) |
-| Grafite | `#252925` (textos) |
-| Títulos editoriais | Instrument Serif (com itálico nos destaques) |
-| Textos | Instrument Sans |
-| Assinatura da marca | Pinyon Script (apenas em “Método”) |
+| Grafite | `#252925` (textos sobre fundo claro) |
+| Títulos | Plus Jakarta Sans 800, com palavras em dourado |
+| Marca e letras C·H·A·V·E | Instrument Serif |
 
-Elementos inspirados nas referências: faixa de destaques, papel com bordas rasgadas, card de preço em formato de ingresso, selo de garantia, pilares numerados com conectores e cards com ícones.
+## Estrutura (ordem de conversão)
 
-## Estrutura da página
+1. **Faixa superior** + **Bloco 01** — promessa, VSL, botão, preço e selos.
+2. **Bloco 02** — identificação emocional (cards conectados).
+3. **Bloco 03** — as sete experiências + card de CTA.
+4. **Bloco 04** — “Existe um caminho…”: 4 passos conectados + os cinco pilares C.H.A.V.E.
+5. **Na prática** — exemplo de estudo de Lucas 15 com os cinco pilares.
+6. **Bloco 04** — quebra da crença limitante + CTA.
+7. **O que você recebe** — capas dos módulos, 3 telas do aplicativo e 3 bônus.
+8. **Para quem é** — 4 perfis + CTA.
+9. **Professor** — foto, apresentação e destaques.
+10. **Oferta** — chaves douradas, lista do que está incluído, caixa de preço e garantia de 7 dias.
+11. **Perguntas frequentes** e **fechamento**.
 
-1. **Bloco 01 — Primeira dobra:** headline visível antes da VSL, vídeo único, botão e preço.
-2. **Bloco 02 — Identificação emocional:** “Você já desejou conhecer muito mais da Palavra de Deus?”
-3. **Bloco 03 — Ampliação do desejo:** as sete experiências.
-4. **Bloco 04 — Mecanismo:** “Existe um caminho…” + os cinco pilares C.H.A.V.E.
-5. **Bloco 04 — Quebra da crença limitante:** “Compreender a Bíblia não precisa ser um privilégio…”
-6. Aplicativo · Professor e depoimentos · Oferta · Garantia · Perguntas frequentes · Fechamento.
+Depoimentos: o bloco já existe no `index.html`, oculto (`hidden`). Preencha somente com experiências reais e remova o atributo `hidden`.
 
 ## Antes de publicar
 
@@ -45,30 +51,27 @@ var CONFIG = {
 };
 ```
 
-- Todos os botões com `data-checkout` passam a levar ao mesmo checkout (mesma ação comercial ao longo da página). Enquanto `checkoutUrl` estiver vazio, eles levam à seção de oferta.
-- Os parâmetros da URL (UTMs etc.) são repassados ao checkout.
-- O vídeo só carrega quando o visitante clica (reprodução iniciada pelo visitante e carregamento rápido). Ative as legendas na plataforma de vídeo.
-- Opcional: capa da VSL em `assets/img/vsl-capa.webp` (veja o comentário no `index.html`).
+Todos os botões de compra (`data-checkout`) levam ao mesmo checkout e repassam as UTMs. O vídeo só carrega quando o visitante clica.
 
-### 2. Conteúdos marcados com “Inserir” / “Informar”
+### 2. Conteúdo hipotético para revisar
 
-Os blocos tracejados com a etiqueta **INSERIR** ou **INFORMAR** indicam conteúdo que precisa ser fornecido. Procure por `INSERIR` e `INFORMAR` no `index.html`:
+Os itens abaixo foram preenchidos com texto **fictício/hipotético** para compor o visual. Procure `HIPOTÉTICO` e `INSERIR` no `index.html` e substitua pelas informações reais:
 
-- [ ] Capturas autênticas da interface do aplicativo (substituir o bloco `.shot-ph` por `<img>`)
-- [ ] Fotografia profissional do professor (substituir `.portrait__ph` por `<img>`)
-- [ ] Apresentação do professor: nome, experiência, formação e informações verificáveis
-- [ ] Depoimentos reais de alunos, com autorização (se não houver, remova o bloco `.testimonials`)
-- [ ] Entregáveis adicionais confirmados (card de oferta)
-- [ ] Período de acesso ao treinamento e ao aplicativo (card de oferta + FAQ)
-- [ ] Cobranças adicionais, se houver (FAQ)
-- [ ] Condição de pagamento, se quiser exibir parcelamento (comentário no card de oferta)
-- [ ] Razão social, CNPJ e e-mail de contato (rodapé)
-- [ ] Links de Política de privacidade e Termos de uso (rodapé)
-- [ ] Imagem de compartilhamento `og:image` 1200 × 630 px (no `<head>`)
+- [ ] Quantidade de módulos e aulas (capas do treinamento e lista da oferta)
+- [ ] Bônus 1, 2 e 3 (Guia rápido, Mapa dos 66 livros, Plano de leitura de 30 dias)
+- [ ] Telas do aplicativo (mockups ilustrativos → trocar por capturas reais)
+- [ ] “Acesso imediato” e “Acesso enviado por e-mail”
+- [ ] Parcelamento “12x de R$ 4,86” e formas de pagamento (Pix, cartão, boleto) — use exatamente o que o checkout oferece
+- [ ] “12 meses de acesso” (oferta e FAQ)
+- [ ] Respostas do FAQ sobre acesso, cobrança adicional, recebimento e celular
+- [ ] Seção “Para quem é”
+- [ ] Professor: foto, nome, apresentação e destaques
+- [ ] Rodapé: razão social, CNPJ, e-mail, links de privacidade e termos
+- [ ] Imagem de compartilhamento `og:image` (1200 × 630 px)
 
 ### 3. Diretrizes respeitadas
 
-Sem menu, sem pop-ups, sem contadores de escassez, animações mínimas (entrada suave única e faixa de destaques lenta, ambas desativadas para quem prefere movimento reduzido) e preço informado próximo de cada botão, antes do checkout.
+Sem menu, sem pop-ups e sem contador de escassez. As animações são mínimas: entrada suave, faixa lenta e brilho no botão, todas desativadas para quem prefere movimento reduzido. O preço aparece perto de cada botão antes do checkout, e há um CTA fixo discreto no celular.
 
 ## Visualizar localmente
 

@@ -73,6 +73,29 @@
     items.forEach(function (el) { observer.observe(el); });
   }
 
+  /* ---------- CTA fixo no celular: aparece depois da primeira dobra e some na oferta ---------- */
+  var sticky = document.querySelector('[data-sticky]');
+  var heroCta = document.querySelector('.hero .btn');
+  if (sticky && heroCta) {
+    var zones = document.querySelectorAll('#oferta, .closing, .footer');
+    var ticking = false;
+    var check = function () {
+      ticking = false;
+      var pastHero = heroCta.getBoundingClientRect().bottom < 0;
+      var inZone = Array.prototype.some.call(zones, function (zone) {
+        var r = zone.getBoundingClientRect();
+        return r.top < window.innerHeight && r.bottom > 0;
+      });
+      sticky.classList.toggle('is-on', pastHero && !inZone);
+    };
+    var onScroll = function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(check); }
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    check();
+  }
+
   /* ---------- Ano no rodapé ---------- */
   document.querySelectorAll('[data-year]').forEach(function (el) {
     el.textContent = new Date().getFullYear();
