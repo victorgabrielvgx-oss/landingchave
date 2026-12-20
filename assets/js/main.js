@@ -13,8 +13,6 @@ function tick() {
     .map(n => String(n).padStart(2,'0')).join(':');
   if (left) return setTimeout(tick, 1000);
   document.querySelectorAll('#prazo,.deadline').forEach(el => el.textContent = 'Oferta de lançamento encerrada');
-  document.querySelector('header .cta').textContent = 'Conheça o método ↓';
-  document.querySelector('header .cta').href = '#video';
   document.querySelectorAll('.price,strong,.band a,#oferta .trust').forEach(el => el.hidden = true);
   buy.disabled = true;
   buy.textContent = 'Oferta encerrada';
