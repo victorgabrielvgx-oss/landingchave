@@ -1,8 +1,8 @@
 @font-face{font-family:Jakarta;src:url(../fonts/plus-jakarta-sans-latin-var.woff2);font-weight:200 800;font-display:swap}
 @font-face{font-family:SerifDisplay;src:url(../fonts/instrument-serif-latin-regular.woff2);font-display:swap}
 *{box-sizing:border-box}
-:root{--gold:#ffc354;--navy:#020d2d;--line:#ffffff29;scroll-behavior:smooth}
-body{margin:0;background:var(--navy);color:white;font:16px/1.65 Jakarta,sans-serif;text-align:center}
+:root{--gold:#ffc354;--petrol:#101d23;--line:#ffffff29;scroll-behavior:smooth}
+body{margin:0;background:var(--petrol);color:white;font:16px/1.65 Jakarta,sans-serif;text-align:center}
 a{color:inherit}button{font:inherit;cursor:pointer;border:0}
 aside,.band{display:flex;align-items:center;justify-content:center;gap:14px;padding:10px 4%;color:#081430;background:linear-gradient(105deg,#e89822,#ffcf62 42%,#ffb234 80%);font-size:15px;font-weight:800}
 time{font-size:18px;font-variant-numeric:tabular-nums;background:#071633;color:white;padding:2px 13px;border-radius:7px;letter-spacing:2px}
@@ -16,7 +16,7 @@ header b{color:white}
 .cta{display:inline-flex;gap:24px;align-items:center;justify-content:center;background:linear-gradient(110deg,#48ed99,#11d98a);color:#02281f;font-weight:800;font-size:17px;padding:17px 32px;text-decoration:none;border-radius:10px;box-shadow:0 9px 32px #0de19030,inset 0 1px #ffffff96;margin-top:30px;transition:.25s}
 .cta span{font:25px/1 Arial}.cta:hover{transform:translateY(-3px);filter:brightness(1.08)}
 .trust{font-size:13px;margin-top:13px;opacity:.84}
-section{padding:88px 0;background:radial-gradient(ellipse at 45% 120%,#112d61,transparent 70%)}
+section{padding:88px 0;background:radial-gradient(ellipse at 45% 120%,#18323a,transparent 70%)}
 .tag{display:flex;align-items:center;gap:13px;justify-content:center;color:var(--gold);text-transform:uppercase;font-weight:800;font-size:12px;letter-spacing:2.4px}
 .tag:before,.tag:after{content:'';width:36px;height:1px;background:currentColor;opacity:.6}
 h2{font-size:clamp(34px,3.45vw,54px);margin:18px 0 30px}
@@ -25,7 +25,7 @@ h3{font-size:23px;line-height:1.25;letter-spacing:-.035em}
 video,#play{width:100%;height:100%;position:absolute;inset:0}
 .hero {
   padding: 30px 0 56px;
-  background: radial-gradient(ellipse at 50% 22%, #17366a 0%, var(--navy) 72%);
+  background: radial-gradient(ellipse at 50% 22%, #1c3941 0%, var(--petrol) 72%);
 }
 .hero .brand { justify-content: center; }
 .hero h1 {
@@ -39,7 +39,7 @@ video,#play{width:100%;height:100%;position:absolute;inset:0}
 .hero b { color: white; }
 #play {
   color: white;
-  background: radial-gradient(ellipse at 50% 40%, #23457d, #081630 76%);
+  background: radial-gradient(ellipse at 50% 40%, #25464d, #101d23 76%);
 }
 #play span {
   display: grid;
@@ -50,7 +50,7 @@ video,#play{width:100%;height:100%;position:absolute;inset:0}
   padding-left: 4px;
   border-radius: 50%;
   background: var(--gold);
-  color: var(--navy);
+  color: var(--petrol);
   font-size: 26px;
   box-shadow: 0 0 0 8px #ffffff26;
 }
@@ -68,7 +68,7 @@ article{padding:32px;border-radius:18px;background:#ffffff08;border:1px solid va
 blockquote{margin:0;padding:35px;border-left:2px solid var(--gold);background:#ffffff08;font:36px/1.2 SerifDisplay}
 blockquote p{font:16px/1.6 Jakarta}
 i{font:50px SerifDisplay;display:block;margin-bottom:16px}
-.scene{display:grid;place-items:center;perspective:1100px;min-height:410px;background:radial-gradient(ellipse,#2555a0,transparent 68%)}
+.scene{display:grid;place-items:center;perspective:1100px;min-height:410px;background:radial-gradient(ellipse,#2a4a50,transparent 68%)}
 .book,.bonus article div{position:relative;display:flex;align-items:center;justify-content:flex-start;flex-direction:column;background:linear-gradient(#071838 25%,transparent 56%),url(../img/chave.webp) 96% bottom/149% auto no-repeat,#041335;width:255px;aspect-ratio:.73;color:#ffda89;font:42px Georgia;padding-top:38px;transform:rotateY(-28deg) rotateZ(5deg);transform-style:preserve-3d;box-shadow:10px 26px 32px #0007,inset 0 0 0 7px #071530,inset 0 0 0 8px #c39847;transition:transform .5s}
 .scene:hover .book{transform:rotateY(-10deg)}
 .book:before{content:'';position:absolute;left:100%;top:1%;height:98%;width:38px;background:repeating-linear-gradient(to right,#eed6a6,#fdf0d1 2px,#a88b5f 3px);transform-origin:left;transform:rotateY(90deg)}
