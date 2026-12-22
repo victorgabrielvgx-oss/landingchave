@@ -6,15 +6,31 @@ video.onended = () => play.hidden = false;
 
 const buy = document.querySelector('#buy');
 buy.onclick = () => document.querySelector('dialog').showModal();
-const end = Date.parse('2026-12-21T00:00:00-03:00');
-function tick() {
-  const left = Math.max(0, Math.ceil((end - Date.now()) / 1000));
-  document.querySelector('#clock').textContent = [Math.floor(left/3600),Math.floor(left/60)%60,left%60]
-    .map(n => String(n).padStart(2,'0')).join(':');
-  if (left) return setTimeout(tick, 1000);
-  document.querySelectorAll('#prazo,.deadline').forEach(el => el.textContent = 'Oferta de lançamento encerrada');
-  document.querySelectorAll('.price,strong,.band a,#oferta .trust').forEach(el => el.hidden = true);
-  buy.disabled = true;
-  buy.textContent = 'Oferta encerrada';
+const clock = document.querySelector('#clock');
+const offerDates = document.querySelectorAll('[data-offer-date]');
+
+function updateCountdown() {
+  const now = new Date();
+  const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+  const secondsLeft = Math.ceil((midnight - now) / 1000);
+  const localDate = [
+    now.getDate(),
+    now.getMonth() + 1
+  ].map(value => String(value).padStart(2, '0')).join('/');
+
+  clock.textContent = [
+    Math.floor(secondsLeft / 3600),
+    Math.floor(secondsLeft / 60) % 60,
+    secondsLeft % 60
+  ].map(value => String(value).padStart(2, '0')).join(':');
+
+  offerDates.forEach(date => {
+    if (date.textContent !== localDate) {
+      date.textContent = localDate;
+    }
+  });
+
+  setTimeout(updateCountdown, 1000 - now.getMilliseconds());
 }
-tick();
+
+updateCountdown();

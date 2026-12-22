@@ -5,7 +5,9 @@
 body{margin:0;background:var(--petrol);color:white;font:16px/1.65 Jakarta,sans-serif;text-align:center}
 a{color:inherit}button{font:inherit;cursor:pointer;border:0}
 aside,.band{display:flex;align-items:center;justify-content:center;gap:14px;padding:10px 4%;color:#081430;background:linear-gradient(105deg,#e89822,#ffcf62 42%,#ffb234 80%);font-size:15px;font-weight:800}
-time{font-size:18px;font-variant-numeric:tabular-nums;background:#071633;color:white;padding:2px 13px;border-radius:7px;letter-spacing:2px}
+aside { padding: 5px 4%; gap: 8px; font-size: 13px; line-height: 1.25; }
+aside svg { width: 16px; height: 16px; flex-shrink: 0; }
+time { font-size: 14px; font-variant-numeric: tabular-nums; background: #071633; color: white; padding: 2px 8px; border-radius: 5px; letter-spacing: 1px; }
 .wrap{width:min(86%,1140px);margin:auto}
 .brand{display:flex;align-items:center;gap:12px;color:var(--gold);font:32px/.95 Georgia;letter-spacing:1px}
 .brand small{display:block;font:700 10px Jakarta;letter-spacing:5px;margin-bottom:4px}
@@ -126,7 +128,7 @@ footer{padding:28px;font-size:13px}dialog{border:none;border-radius:18px;padding
 .grid,.split{grid-template-columns:1fr;gap:18px}.grid{margin-top:28px}
 section{padding:56px 0}h2{font-size:32px}h2 br{display:none}
 .band{flex-direction:column;gap:8px;font-size:14px}
-aside{font-size:12px;gap:8px;line-height:1.3;padding:10px 3%}aside svg{flex-shrink:0;width:18px}time{font-size:15px;padding:6px 8px;letter-spacing:1px}
+aside { padding-inline: 3%; font-size: 12px; }
 .cta{font-size:16px;gap:14px;padding:16px 18px;width:min(100%,360px);margin-top:22px}
 .trust{font-size:12px}.tag{font-size:11px;letter-spacing:1.7px}
 #play span{width:56px;font-size:22px}.frame{border-radius:13px}
