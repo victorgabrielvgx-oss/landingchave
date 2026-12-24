@@ -1,9 +1,3 @@
-const video = document.querySelector('video');
-const play = document.querySelector('#play');
-play.onclick = () => video.play();
-video.onplay = () => play.hidden = true;
-video.onended = () => play.hidden = false;
-
 const dialog = document.querySelector('dialog');
 function showMessage(title, message) {
   dialog.querySelector('h3').textContent = title;
