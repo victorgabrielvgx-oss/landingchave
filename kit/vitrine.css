@@ -4,7 +4,6 @@
   background:radial-gradient(ellipse at 49% 40%,#21474b 0%,#132d34 42%,#0c1e24 75%,#0b191f);
 }
 .hero .cta {margin-top:22px}
-.hero h1 em {background-image:linear-gradient(120deg,#e1a454,#ffe4a4 43%,#ffc46a 72%)}
 .collection {
   position:relative;
   width:min(99vw,810px);
@@ -116,8 +115,6 @@
 .progress-line::before {content:"";position:absolute;inset:0;background:#ffd699;transform:scaleX(var(--progress,.32));transform-origin:left}
 @media(max-width:740px){
   .hero {padding:26px 0 34px}
-  .hero h1 {font-size:clamp(24px,6.5vw,38px)}
-  .hero h1 em {font-size:1.26em}
   .collection {margin:24px 0 22px;width:100vw}
   .hero .cta {margin-top:20px;gap:10px;padding-inline:12px}
 }
@@ -132,7 +129,6 @@
 }
 @media(min-width:741px) and (max-height:800px) {
   .hero {padding-top:22px}
-  .hero h1 {font-size:clamp(29px,5.2vh,42px);margin:10px auto}
   .hero .cta {margin-top:16px}
 }
 /* Gênesis 12 • formação do conjunto */
@@ -148,7 +144,6 @@
 
 .collection {pointer-events:none}
 .lesson {text-align:left;overflow:hidden;background:#061114}
-.hero h1 {margin:0 auto 14px}
 .hero .intro {font-size:clamp(15px,1.38vw,18px);line-height:1.52;max-width:750px;text-wrap:pretty}
 .hero strong {color:white}
 .hero .cta {background:linear-gradient(125deg,#10815d,#075843);color:white;box-shadow:inset 0 1px 0 #ffffff55,0 6px 24px #001c1966;border:1px solid #73cfab;margin-top:6px;width:min(100%,490px)}
@@ -160,4 +155,4 @@
 .faces i:nth-child(3){background-position-x:50%}
 .faces i:nth-child(4){background-position-x:75%}
 .faces i:nth-child(5){background-position-x:100%}
-@media(max-width:740px){.hero h1{font-size:6.5vw}.hero .cta{font-size:clamp(12px,3.55vw,16px);gap:6px;padding-inline:6px}.collection{margin-block:16px}}
+@media(max-width:740px){.hero .cta{font-size:clamp(12px,3.55vw,16px);gap:6px;padding-inline:6px}.collection{margin-block:16px}}
