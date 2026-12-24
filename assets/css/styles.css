@@ -176,6 +176,38 @@ h2 { font-size: clamp(30px, 3vw, 45px); line-height: 1.17; margin: 0 auto 25px; 
   background-position: var(--position) 27%;
   background-color: var(--petrol);
 }
+#previas {overflow:hidden;padding:clamp(42px,6vw,78px) 0;background:radial-gradient(ellipse at 50% 48%,#e7dfcb,transparent 55%),#faf9f5}
+#previas h2 {max-width:840px;margin:14px auto}
+#previas p {margin:8px auto;font-size:clamp(15px,1.7vw,19px)}
+#previas h3 {font-size:clamp(20px,2.4vw,29px);margin:30px auto 0}
+#previas a {display:inline-block;color:#11634e;font-weight:700;margin-top:8px;text-underline-offset:5px}
+.samples {width:min(100vw,960px);position:relative;left:50%;transform:translateX(-50%);container-type:inline-size}
+#samples {position:relative;display:grid;place-items:center;perspective:115cqw;height:49cqw;touch-action:pan-y pinch-zoom;user-select:none}
+#samples button {position:absolute;padding:0;background:transparent;width:36%;aspect-ratio:41/53;transition:transform .48s,opacity .35s;cursor:zoom-in;z-index:3}
+#samples img {width:100%;height:100%;display:block;object-fit:cover}
+#samples button[data-offset="-1"],#samples button[data-offset="1"] {z-index:2;cursor:pointer;opacity:.88;transform:translateX(calc(var(--side)*84%)) translateZ(-13cqw) rotateY(calc(var(--side)*-32deg))}
+#samples [data-offset="-1"] {--side:-1}
+#samples [data-offset="1"] {--side:1}
+#samples button:is([data-offset="-2"],[data-offset="2"]) {opacity:0;z-index:0;transform:translateZ(-42cqw) scale(.7)}
+#samples [data-kind] {overflow:hidden;border-radius:5%;scale:.88;box-shadow:0 10px 20px #14282944;color:white;cursor:pointer;background:#102128}
+#samples [data-kind] img {object-position:85% center;mask-image:linear-gradient(black 38%,transparent 85%)}
+#samples b {position:absolute;bottom:8%;inset-inline:0;font:4.5cqw/1 SerifDisplay,serif}
+#samples span {position:absolute;top:49%;left:50%;transform:translate(-50%,-50%);border-radius:50%;background:#10212888;border:1px solid #fff9;font-size:2.4cqw;width:6cqw;line-height:6cqw}
+.samples .controls {margin:0 auto 6px;font-weight:700;gap:12px}
+.samples .controls span {min-width:180px}
+.samples small {color:#57636a}
+.sample-view {background:transparent;padding:0;max-width:98vw;width:fit-content;overflow:visible}
+.sample-view::backdrop {background:#06161ded}
+.sample-view img,.sample-view video {display:block;max-width:98vw;max-height:80dvh}
+.sample-view button {display:block;margin-left:auto;background:transparent;color:white;font-size:32px;width:44px;height:44px}
+@media(max-width:680px){
+  #samples {height:91cqw}
+  #samples button {width:68%}
+  #samples button:is([data-offset="-1"],[data-offset="1"]) {transform:translateX(calc(var(--side)*60%)) translateZ(-25cqw) rotateY(calc(var(--side)*-32deg))}
+  #samples b {font-size:9cqw}
+  #samples span {font-size:5cqw;width:13cqw;line-height:13cqw}
+}
+@media(prefers-reduced-motion:reduce){#samples button {transition:none}}
 .carousel { margin: 32px auto 0; max-width: 980px; }
 #slides {
   display: flex;
