@@ -49,14 +49,14 @@
   position:absolute;
   transform:translate(-50%,-50%) rotate(var(--angle,0deg));
 }
-.back-plane>img:nth-child(1) {width:27.33%;left:19.9%;top:38.5%;--angle:-14deg}
-.back-plane>img:nth-child(2) {width:27.33%;left:79.6%;top:38.2%;--angle:15deg}
-.back-plane>img:nth-child(3) {width:23.92%;left:17.92%;top:56%;--angle:-29deg;z-index:-1}
-.back-plane>img:nth-child(4) {width:24.26%;left:82.17%;top:54.1%;--angle:29deg;z-index:-1}
-.front-plane>img:first-child {width:40.73%;left:21.67%;top:75.9%}
-.front-plane>img:nth-child(2) {width:20.41%;left:85.33%;top:61.6%;--angle:-4deg}
+.back-plane>img:nth-child(1) {width:27%;left:27.1%;top:36.5%;--angle:-7deg}
+.back-plane>img:nth-child(2) {width:26.65%;left:35.2%;top:39%;--angle:8deg}
+.back-plane>img:nth-child(3) {width:25.3%;left:17.4%;top:46.3%;--angle:-25deg;z-index:-1}
+.back-plane>img:nth-child(4) {width:25%;left:40.8%;top:44.9%;--angle:19deg;z-index:-1}
+.front-plane>img:first-child {width:41.52%;left:20%;top:74.7%}
+.front-plane>img:nth-child(2) {width:17.05%;left:38%;top:68.5%;--angle:-5deg}
 .slate {
-  position:absolute;left:17.5%;top:7%;width:65%;height:74%;
+  position:absolute;left:36%;top:13%;width:61%;height:69.45%;
   border-radius:3.15cqw;
   transform-style:preserve-3d;
   transform:rotateX(5deg) rotateY(-5deg) rotateZ(-1deg);
@@ -137,7 +137,7 @@
 .presenting .front-plane {z-index:3}
 .lesson>img {object-position:88% 50%}
 .lesson {pointer-events:none}
-.lesson-title {top:28%;font-size:4.6cqw}
+.lesson-title {top:25%;left:15%;font-size:4.6cqw}
 .lesson-title small {font-size:1.18cqw;letter-spacing:.16em}
 .lesson::before {background:linear-gradient(90deg,#061c22ab,transparent 53%),linear-gradient(0deg,#011516ab,transparent 32%)}
 .lesson-top span+span {display:none}
