@@ -517,58 +517,10 @@ dialog::backdrop { background: #000a; }
 .tracos path { fill: none; stroke: var(--errado); stroke-width: 4.2; stroke-linecap: round; stroke-linejoin: round; }
 .selo { position: absolute; display: grid; place-items: center; width: 5cqw; height: 5cqw; margin: -2.5cqw 0 0 -2.5cqw; border: .45cqw solid #fff; border-radius: 50%; background: #0f1f25; color: #fff; font-size: 2.9cqw; font-weight: 800; line-height: 1; }
 .leitura h2 mark { padding: 0 .12em; margin-left: -.06em; background: linear-gradient(var(--gold), var(--gold)) 0 72% / 100% 78% no-repeat; color: inherit; white-space: nowrap; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.conta { grid-area: conta; margin-top: clamp(26px, 3vw, 40px); }
-.conta p { max-width: 15em; font-size: clamp(25px, 2.9vw, 38px); font-weight: 700; line-height: 1.22; letter-spacing: -.045em; text-wrap: balance; }
-.conta b { padding: .02em .16em .06em; margin-inline: -.04em; background: var(--gold); }
-.vezes { color: var(--errado); font-size: 1.3em; font-style: normal; font-weight: 800; line-height: 0; }
-.conta .conta-legenda { max-width: 32em; margin-top: 12px; font-size: 16px; font-weight: 400; line-height: 1.45; letter-spacing: 0; }
 
 /* Cada passo leva o mesmo número que sai do versículo; tudo fica visível, sem toque */
-.passos-lista { display: grid; gap: 12px; margin: clamp(28px, 4vw, 56px) 0 0; padding: 0; list-style: none; }
-.passo { position: relative; display: grid; grid-template-columns: 74px minmax(0, 1.1fr) minmax(0, 1.25fr) minmax(0, 1.1fr); gap: 0 clamp(20px, 2.6vw, 40px); padding: clamp(24px, 2.5vw, 34px) clamp(20px, 2.8vw, 40px) clamp(24px, 2.5vw, 34px) 0; background: #fff; }
-.disco { position: absolute; left: clamp(18px, 1.9vw, 26px); top: clamp(24px, 2.5vw, 34px); display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #0f1f25; color: #fff; font-size: 27px; font-weight: 800; line-height: 1; }
-.passo-titulo { grid-column: 2; }
-.passo h3 { font-size: clamp(27px, 2.7vw, 37px); font-weight: 700; line-height: 1.05; letter-spacing: -.05em; text-wrap: balance; }
-.passo-sub { margin-top: 8px !important; font-size: 17px; font-weight: 700; line-height: 1.35; }
-.passo-pergunta { margin-top: 2px !important; font-size: 16px; line-height: 1.4; }
-.passo-como { font-size: 16px; line-height: 1.42; }
-.passo-como > p { font-weight: 700; text-wrap: balance; }
-.passo-como ul { margin: 9px 0 0; padding: 0 0 0 18px; list-style: disc; }
-.passo-como li + li { margin-top: 6px; }
-.passo-como li::marker { color: #d9921f; }
-.passo-efeito { font-size: 16px; line-height: 1.42; }
-.passo-efeito p { position: relative; padding-left: 30px; }
-.passo-efeito p + p { margin-top: 16px !important; }
-.passo-efeito strong { display: block; font-size: 14px; line-height: 1.6; }
-.passo-efeito p::before { position: absolute; left: 0; top: 1px; display: grid; place-items: center; width: 21px; height: 21px; border-radius: 50%; font-size: 12px; font-weight: 800; line-height: 1; }
-.muda::before { content: "✓"; background: var(--certo); color: #fff; }
-.sem::before { content: "✕"; background: var(--errado); color: #fff; }
 
 /* ===== Quatro passos · 2 de 3: a demonstração ===== */
-.demonstra { padding: clamp(56px, 7vw, 100px) 0; background: #fff; color: #0f1f25; text-align: left; overflow: hidden; }
-.demonstra p { margin: 0; color: inherit; }
-.demonstra h2 { max-width: 15em; margin: 0; font-size: clamp(27px, 3.9vw, 48px); font-weight: 700; line-height: 1.06; letter-spacing: -.045em; text-wrap: balance; }
-.verso-inteiro { display: grid; grid-template-columns: 7fr 5fr; gap: 12px clamp(32px, 6vw, 96px); align-items: end; margin-top: clamp(24px, 3.4vw, 48px); }
-.verso-inteiro p { font-size: 17px; line-height: 1.45; }
-.verso-inteiro .verso-citacao { font: 400 clamp(32px, 4.2vw, 54px)/1.02 SerifDisplay, Georgia, serif; letter-spacing: -.02em; text-wrap: balance; }
-.verso-citacao span { font: 500 15px/1.4 Jakarta, sans-serif; letter-spacing: 0; white-space: nowrap; }
-.verso-inteiro .generica { position: relative; justify-self: start; padding: 14px 20px 15px 50px; border-radius: 4px 20px 20px 20px; background: #fbe6e2; }
-.generica b { display: block; }
-.generica::before { content: "✕"; position: absolute; left: 16px; top: 16px; display: grid; place-items: center; width: 23px; height: 23px; border-radius: 50%; background: var(--errado); color: #fff; font-size: 13px; font-weight: 800; line-height: 1; }
-.trechos { margin: clamp(26px, 3.4vw, 48px) 0 0; padding: 0; list-style: none; }
-.trecho { display: grid; grid-template-columns: 5fr 6fr; gap: 14px clamp(32px, 5vw, 76px); padding: clamp(24px, 2.8vw, 40px) 0; border-top: 2px solid #0f1f25; }
-.palavra { align-self: start; font: 400 clamp(60px, 7.6vw, 100px)/.98 SerifDisplay, Georgia, serif; letter-spacing: -.035em; }
-.palavra mark { padding: 0 .09em .03em; margin-left: -.07em; color: inherit; background: linear-gradient(var(--gold), var(--gold)) 0 56% / 100% 52% no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background-size .9s .15s cubic-bezier(.6,0,.2,1); }
-.aguarda .palavra mark { background-size: 0 52%; }
-.nota-nome { display: flex; align-items: center; gap: 9px; font-size: 15px; font-weight: 700; line-height: 1.4; }
-.nota-nome b { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #0f1f25; color: #fff; font-size: 14px; line-height: 1; }
-.nota h3 { margin-top: 10px; font-size: clamp(23px, 2.4vw, 32px); font-weight: 700; line-height: 1.12; letter-spacing: -.045em; text-wrap: balance; }
-.nota h3 + p { margin-top: 12px; font-size: 17px; line-height: 1.52; }
-.nota .nota-ref { margin-top: 12px; font-size: 14px; line-height: 1.45; color: #4d6167; }
-.nota .nota-pergunta { margin-top: 16px; font: 400 clamp(27px, 2.7vw, 36px)/1.08 SerifDisplay, Georgia, serif; letter-spacing: -.015em; text-wrap: balance; }
-.demonstra .aberta { position: relative; width: fit-content; margin-top: clamp(10px, 1.4vw, 18px); padding: 16px 24px 17px 54px; border-radius: 20px 20px 20px 4px; background: #dff1e6; font-size: clamp(18px, 1.8vw, 22px); font-weight: 600; line-height: 1.35; letter-spacing: -.02em; }
-.aberta b { font-size: 15px; letter-spacing: 0; }
-.demonstra .aberta::before { content: "✓"; top: 18px; background: var(--certo); }
 
 /* ===== Quatro passos · 3 de 3: antes e depois ===== */
 .virada { padding: clamp(64px, 8vw, 116px) 0; background: #0f1f25; text-align: left; overflow: hidden; }
@@ -591,28 +543,10 @@ dialog::backdrop { background: #000a; }
 .virada-fim p { margin: 0; color: #fff; font-size: clamp(25px, 3vw, 40px); font-weight: 600; line-height: 1.15; letter-spacing: -.045em; text-wrap: balance; }
 
 @media (max-width: 1000px) {
-  .passo { grid-template-columns: 74px minmax(0, 1fr) minmax(0, 1fr); row-gap: 20px; }
-  .passo-titulo { grid-column: 2 / -1; }
-  .passo-como { grid-column: 2; }
 }
 @media (max-width: 740px) {
   .leitura-topo { display: block; }
   .salta { width: 100vw; margin: 6px calc(50% - 50vw) 0; }
-  .conta { margin-top: 0; }
-  .passo { grid-template-columns: 62px minmax(0, 1fr); gap: 14px 12px; padding: 20px 18px 22px 0; }
-  .disco { left: 16px; top: 20px; width: 40px; height: 40px; font-size: 21px; }
-  .passo-titulo { min-height: 60px; }
-  .passo h3 { font-size: 28px; }
-  .passo-sub { margin-top: 5px !important; font-size: 16px; }
-  .passo-pergunta { font-size: 15.5px; }
-  .passo-como, .passo-efeito { grid-column: 1 / -1; padding-left: 18px; font-size: 15.5px; }
-  .passo-como li + li { margin-top: 4px; }
-  .passo-efeito p + p { margin-top: 10px !important; }
-  .verso-inteiro { grid-template-columns: minmax(0, 1fr); }
-  .verso-inteiro p { font-size: 16px; }
-  .trecho { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 20px 0 24px; }
-  .palavra { font-size: clamp(46px, 14vw, 60px); }
-  .nota h3 + p { font-size: 16px; }
   .destinos { grid-template: none; grid-auto-flow: row; gap: 14px; }
   .destinos article { display: block; padding: 16px 20px 20px; border-radius: 24px; }
   .destinos img { height: 150px; margin: 0 auto; }
@@ -686,7 +620,7 @@ dialog::backdrop { background: #000a; }
 
 /* ===== Celular: a mesma página, com menos rolagem ===== */
 @media (max-width: 740px) {
-  section, .material, .leitura, .demonstra, .entra, .virada, #previas { padding: 40px 0; }
+  section, .material, .leitura, .entra, .virada, #previas { padding: 40px 0; }
   .entra { padding-bottom: 40px; }
   #oferta { padding-top: 0; }
   .support { padding-block: 34px; }
@@ -736,25 +670,7 @@ dialog::backdrop { background: #000a; }
   .leitura h2 { font-size: 31px; }
   .leitura-texto { margin-top: 12px; font-size: 16px; }
   .salta { width: 62vw; margin: 14px auto 4px; }
-  .conta p { max-width: none; font-size: 23px; }
-  .conta .conta-legenda { margin-top: 6px; font-size: 15.5px; }
-  .passos-lista { gap: 10px; margin-top: 22px; }
-  .passo { gap: 10px 12px; padding: 16px 16px 18px 0; }
-  .disco { top: 17px; width: 36px; height: 36px; font-size: 19px; }
-  .passo-titulo { min-height: 0; }
-  .passo h3 { font-size: 25px; }
-  .passo-como, .passo-efeito { font-size: 15px; line-height: 1.38; }
-  .passo-como ul { margin-top: 6px; }
 
-  .verso-inteiro { margin-top: 18px; }
-  .verso-inteiro .verso-citacao { font-size: 29px; }
-  .trechos { margin-top: 20px; }
-  .trecho { gap: 9px; padding: 15px 0 18px; }
-  .palavra { font-size: 42px; }
-  .nota h3 { margin-top: 7px; font-size: 21px; }
-  .nota h3 + p { margin-top: 8px; font-size: 15.5px; line-height: 1.46; }
-  .nota .nota-ref { margin-top: 8px; font-size: 13px; }
-  .nota .nota-pergunta { margin-top: 12px; font-size: 25px; }
 
   .virada h2 { font-size: 29px; }
   .destinos { gap: 10px; margin-top: 22px; }
@@ -806,5 +722,61 @@ dialog::backdrop { background: #000a; }
 .ideal .checks { margin-bottom: 0; }
 .ideal .checks li:last-child { border-bottom: 0; }
 @media (max-width: 740px) { .ideal h2 { margin-bottom: 10px; } }
-.demonstra-botao { text-align: center; }
-.demonstra-botao .cta { min-width: min(100%, 300px); }
+
+/* ===== Dobra 1 · quatro perguntas ===== */
+.leitura .chave-sub { max-width: 34em; margin-top: clamp(14px, 1.6vw, 22px); font-size: clamp(16px, 1.5vw, 20px); line-height: 1.45; }
+.chave-lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: clamp(22px, 3.2vw, 46px) 0 0; padding: 0; list-style: none; }
+.chave-lista li { padding: clamp(18px, 2.4vw, 34px); border-radius: 24px; background: #fff; }
+.chave-nome { display: flex; align-items: center; gap: 12px; }
+.chave-nome b { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #0f1f25; color: #fff; font-size: 21px; font-weight: 800; line-height: 1; }
+.chave-nome h3 { font-size: clamp(22px, 2vw, 27px); font-weight: 700; line-height: 1.1; letter-spacing: -.04em; }
+.leitura .chave-pergunta { margin-top: 16px; font: 400 clamp(31px, 3.3vw, 44px)/1.02 SerifDisplay, Georgia, serif; letter-spacing: -.025em; text-wrap: balance; }
+.chave-pergunta + p { margin-top: 12px !important; font-size: 17px; line-height: 1.5; }
+
+/* ===== Dobra 2 · o versículo ===== */
+.lido { background: #fff; }
+.lido .leitura-topo { grid-template: "titulo biblia" auto "texto biblia" 1fr / minmax(0, 1.12fr) minmax(0, 1fr); }
+.lido h2 { font-size: clamp(30px, 4vw, 50px); line-height: 1.05; }
+.lido .leitura-texto em { color: inherit; background: none; -webkit-text-fill-color: currentColor; font-style: italic; }
+.leitura .lido-verso { font: 400 clamp(30px, 3.2vw, 42px)/1.04 SerifDisplay, Georgia, serif; letter-spacing: -.02em; text-wrap: balance; }
+.lido-verso span { display: block; margin-top: 7px; font: 500 15px/1.4 Jakarta, sans-serif; letter-spacing: 0; }
+.lido-lista { margin: clamp(20px, 3vw, 42px) 0 0; padding: 0; list-style: none; }
+.lido-lista li { display: grid; grid-template-columns: 5fr 7fr; gap: 10px clamp(24px, 4vw, 60px); align-items: center; padding: clamp(18px, 2.2vw, 30px) 0; border-top: 2px solid #0f1f25; }
+.etapa-1 { --cor: #ffc93f; } .etapa-2 { --cor: #7cc3f7; } .etapa-3 { --cor: #86e397; } .etapa-4 { --cor: #ff9c95; }
+.leitura .lido-palavra { font: 400 clamp(38px, 5.4vw, 72px)/1 SerifDisplay, Georgia, serif; letter-spacing: -.035em; white-space: nowrap; }
+.lido-palavra mark { padding: 0 .1em .03em; margin-left: -.06em; color: inherit; background: linear-gradient(var(--cor), var(--cor)) 0 66% / 100% 56% no-repeat; }
+.lido-lista h3 { display: flex; align-items: center; gap: 9px; font-size: 19px; font-weight: 700; letter-spacing: -.025em; }
+.lido-lista h3 b { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; background: #0f1f25; color: #fff; font-size: 15px; line-height: 1; letter-spacing: 0; }
+.lido-lista h3 + p { margin-top: 8px; font-size: 17.5px; line-height: 1.5; }
+.lido-lista p span { color: #4d6167; font-size: 14.5px; }
+.lido-fim { margin-top: clamp(10px, 1.6vw, 24px); padding: clamp(24px, 3.6vw, 52px) 20px clamp(26px, 3.8vw, 54px); border-radius: 28px; background: #d3eedd; text-align: center; }
+.lido-fim p { font-size: 18px; font-weight: 700; }
+.leitura .lido-mensagem { max-width: 15em; margin: 8px auto 0; font: italic 400 clamp(33px, 4.4vw, 58px)/1.03 SerifDisplay, Georgia, serif; letter-spacing: -.025em; text-wrap: balance; }
+.lido-fim .cta { margin-top: 26px; }
+@media (max-width: 740px) {
+  .chave-lista { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 18px; }
+  .chave-lista li { padding: 16px 17px 17px; border-radius: 20px; }
+  .chave-nome { gap: 10px; }
+  .chave-nome b { width: 32px; height: 32px; font-size: 17px; }
+  .chave-nome h3 { font-size: 19px; }
+  .leitura .chave-pergunta { margin-top: 9px; font-size: 30px; }
+  .chave-pergunta + p { margin-top: 6px !important; font-size: 15.5px; line-height: 1.44; }
+  .lido h2 { font-size: 27px; }
+  .lido .salta { margin-top: 16px; }
+  .leitura .lido-verso { font-size: 29px; }
+  .lido-verso span { margin-top: 4px; font-size: 14px; }
+  .lido-verso + p { margin-top: 10px !important; }
+  .lido-lista { margin-top: 12px; }
+  .lido-lista li { grid-template-columns: minmax(0, 1fr); gap: 9px; padding: 15px 0 17px; }
+  .leitura .lido-palavra { font-size: 38px; }
+  .lido-lista h3 { font-size: 17px; }
+  .lido-lista h3 + p { margin-top: 5px; font-size: 15.5px; line-height: 1.45; }
+  .lido-fim { padding: 22px 17px 20px; border-radius: 22px; }
+  .lido-fim p { font-size: 16px; }
+  .leitura .lido-mensagem { margin-top: 5px; font-size: 32px; }
+  .lido-fim .cta { margin-top: 17px; }
+}
+
+/* As duas dobras usam o mesmo fundo da 2ª dobra da página */
+#metodo, #demonstracao { background: radial-gradient(ellipse at 50% 48%, #e7dfcb, transparent 55%), #faf9f5; }
+#demonstracao { padding-top: 0; }
