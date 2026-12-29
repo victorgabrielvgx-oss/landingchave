@@ -828,3 +828,7 @@ dialog::backdrop { background: #000a; }
 }
 /* Listas com ✓ e ✕: o texto fica junto do ícone */
 .vias li:not(.via-chave), .destinos ul { text-align: left; }
+
+/* 2ª dobra: a mesma foto horizontal em todas as telas */
+.produto3d { width: min(100%, 940px); margin: clamp(12px, 2.4vw, 30px) auto 0; }
+@media (min-width: 741px) { #previas h2 { max-width: 20em; } #previas h3 { margin-top: 22px; } }
